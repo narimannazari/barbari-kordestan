@@ -45,3 +45,17 @@ orderForm.addEventListener("submit", function (event) {
     submitButton.textContent = "ارسال سفارش";
   });
 });
+
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/service-worker.js")
+      .then(() => {
+        console.log("اپلیکیشن باربری کردستان آماده است");
+      })
+      .catch((error) => {
+        console.error("خطا در فعال‌سازی:", error);
+      });
+  });
+}
+
