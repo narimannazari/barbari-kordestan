@@ -1,1 +1,22 @@
-
+{
+  "id": "/",
+  "name": "باربری کردستان",
+  "short_name": "باربری کردستان",
+  "description": "ثبت سفارش حمل بار از سنندج به سراسر ایران",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0877c9",
+  "orientation": "portrait",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
