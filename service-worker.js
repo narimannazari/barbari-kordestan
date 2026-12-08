@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "barbari-kordestan-v1";
+const CACHE_NAME = "barbari-kordestan-v2";
 
 const FILES_TO_CACHE = [
   "/",
@@ -7,7 +7,9 @@ const FILES_TO_CACHE = [
   "/styles.css",
   "/script.js",
   "/manifest.json",
-  "/icon.svg"
+  "/icon.svg",
+  "/barbari-icon-192.png",
+  "/barbari-icon-512.png"
 ];
 
 self.addEventListener("install", (event) => {
